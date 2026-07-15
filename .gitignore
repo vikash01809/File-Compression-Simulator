@@ -1,0 +1,26 @@
+# Compiled binaries
+*.o
+*.exe
+*.out
+compressor
+compressor.exe
+
+# Compressed output files
+*.huf
+
+# Decompressed output (we keep the original sample though)
+decompressed_*
+
+# IDE / Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Build directory
+build/

@@ -1,0 +1,27 @@
+The quick brown fox jumps over the lazy dog.
+Huffman coding is a greedy algorithm used for lossless data compression.
+It was developed by David A. Huffman in 1952 while he was a Ph.D. student at MIT.
+
+The algorithm works by assigning variable-length codes to characters based on
+their frequency of occurrence. Characters that appear more frequently are given
+shorter codes, while less frequent characters receive longer codes.
+
+This approach is optimal among all methods that encode each character separately.
+It is widely used in real-world applications such as:
+  - ZIP file compression
+  - JPEG image compression (as part of the pipeline)
+  - MP3 audio compression
+  - Data transmission protocols
+
+Fun fact: Huffman coding is an example of a prefix code, meaning no code is a
+prefix of any other code. This makes it uniquely decodable without any ambiguity!
+
+Let's see how well this file compresses. The more repetition and skewed frequency
+distribution a file has, the better Huffman coding will perform. English text
+typically compresses to about 60-70% of its original size using Huffman coding alone.
+
+ABCDEFGHIJKLMNOPQRSTUVWXYZ
+abcdefghijklmnopqrstuvwxyz
+0123456789
+
+"To compress, or not to compress, that is the question." - A programmer, probably.
